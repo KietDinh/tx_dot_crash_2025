@@ -1,0 +1,38 @@
+{
+  "name": "crash-clock",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "dependencies": {
+    "deck.gl": "9.1.12",
+    "h3-js": "4.2.1",
+    "maplibre-gl": "5.6.0",
+    "papaparse": "5.5.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-map-gl": "8.0.4",
+    "zustand": "5.0.3"
+  },
+  "devDependencies": {
+    "@types/papaparse": "5.3.15",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.5.2",
+    "typescript": "5.8.3",
+    "vite": "6.3.5"
+  },
+  "overrides": {
+    "@luma.gl/core": "9.1.9",
+    "@luma.gl/engine": "9.1.9",
+    "@luma.gl/shadertools": "9.1.9",
+    "@luma.gl/webgl": "9.1.9",
+    "@luma.gl/gltf": "9.1.9",
+    "@luma.gl/constants": "9.1.9",
+    "@luma.gl/arrow": "9.1.9"
+  }
+}
